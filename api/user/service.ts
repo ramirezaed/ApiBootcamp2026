@@ -55,7 +55,7 @@ const userService = {
 
     if (data.email) {
       const isEmailTaken = await userDao.findbyEmail(data.email);
-      if (isEmailTaken) {
+      if (isEmailTaken && isEmailTaken._id.toString() !== id) {
         throw new HttpError(
           409,
           "El email ya está registrado por otro usuario",
