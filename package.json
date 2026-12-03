@@ -9,6 +9,9 @@
   "scripts": {
     "dev": "tsx watch server.ts",
     "server": "npm run dev",
+    "seed": "tsx db/seed.ts",
+    "test": "tsx test/api.test.ts",
+    "test:e2e": "tsx test/e2e.test.ts",
     "build": "tsc",
     "start": "node dist/server.js"
   },
